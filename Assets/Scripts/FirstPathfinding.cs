@@ -205,7 +205,7 @@ namespace DFSBFS
 
         void OnDrawGizmos()
         {
-            if (Graph == null) return;
+            if (Graph == null || !Application.isPlaying) return;
             foreach (var node in Graph)
             {
                 Gizmos.color = node.visited ? Color.green : Color.red;
